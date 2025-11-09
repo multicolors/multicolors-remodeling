@@ -1,2 +1,1 @@
-# multicolors-remodeling
-Official website for Multi Colors &amp; Remodeling
+index.html
